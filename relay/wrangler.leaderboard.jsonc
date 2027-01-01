@@ -1,0 +1,10 @@
+{
+  "$schema":"node_modules/wrangler/config-schema.json",
+  "name":"dafeilong-leaderboard",
+  "main":"leaderboard.mjs",
+  "compatibility_date":"2026-03-01",
+  "workers_dev":true,
+  "preview_urls":false,
+  "durable_objects":{"bindings":[{"name":"BOARD","class_name":"ComboBoard"}]},
+  "migrations":[{"tag":"v1","new_sqlite_classes":["ComboBoard"]}]
+}

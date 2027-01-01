@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手机大肥龙</title><link rel="stylesheet" href="/style.css">
+<script type="module" src="/desk.js"></script></head>
+<body>
+<header><span class="logo" aria-hidden="true">桥</span><h1>手机大肥龙</h1><span id="live" role="status">检查中继…</span></header>
+<main>
+<section id="gate">
+<label for="import">载入控制凭据</label>
+
+<div class="row"><input id="import" type="file" aria-label="载入现有会话"></div>
+<p id="warn" role="alert"></p>
+<a href="/bridge.apk" download>下载 Android 安装包</a>　<a href="/practice.apk" download>下载验收板</a>
+</section>
+<div id="work" hidden>
+<section id="view">
+<div id="empty">等待读取画面</div>
+<img id="image" hidden alt="手机最新画面，点击可点按，拖动可滑动" draggable="false">
+<div id="caption"></div>
+</section>
+<aside>
+<div class="row"><b id="device"></b><button class="danger" id="end">断开</button></div>
+<p id="network"></p>
+<div class="row"><select aria-label="已授权的应用" id="apps"></select><button id="launch">启动</button></div>
+<div class="row"><button id="screen">读取画面</button><button id="state" class="light">仅界面</button><button id="back" class="light">返回</button></div>
+<form id="input"><label for="text">输入文字</label>
+<div class="row"><input id="text" autocomplete="off"><select id="mode" aria-label="写入方式"><option value="replace">替换</option><option value="append">追加</option><option value="insert">插入</option></select><button>写入</button></div></form>
+<details><summary>屏幕与系统操作</summary>
+<div class="row"><select id="display" aria-label="显示器"><option value="0">主屏</option></select><select id="format" aria-label="图像格式"><option value="jpeg">JPEG</option><option value="png">PNG</option></select><input id="quality" aria-label="JPEG 质量" type="number" min="0" max="100" value="86"></div>
+<div class="row wrap"><button class="light" id="home">桌面</button><button class="light" id="recents">最近任务</button><button class="light" id="notifications">通知栏</button><button class="light" id="quickSettings">快捷设置</button></div>
+<button id="ocr">识别屏幕文字</button><pre id="lines"></pre></details>
+<details><summary>坐标、长按与多指手势</summary>
+<div class="row"><input aria-label="起点 X" id="x" type="number" placeholder="X"><input aria-label="起点 Y" id="y" type="number" placeholder="Y"><button id="tap">点按</button></div>
+<div class="row"><input aria-label="终点 X" id="x2" type="number" placeholder="终点 X"><input aria-label="终点 Y" id="y2" type="number" placeholder="终点 Y"><button id="swipe">滑动</button></div>
+<div class="row"><input id="duration" aria-label="手势时长" type="number" min="1" placeholder="时长（毫秒，选填）"><button id="hold">长按</button></div>
+<textarea aria-label="多指路径" id="strokes" rows="3" placeholder='[{"ms":500,"points":[[100,200],[50,200]]},{"ms":500,"points":[[200,200],[250,200]]}]'></textarea>
+<button id="gesture" class="light">执行手势</button></details>
+<details><summary>剪贴板与文件</summary>
+<textarea aria-label="剪贴板或文件内容" id="data" rows="4" placeholder="剪贴板或文件内容"></textarea>
+<div class="row"><button id="readClip" class="light">读取剪贴板</button><button id="writeClip" class="light">写入剪贴板</button></div>
+<div class="row"><input id="path" aria-label="文件相对路径" placeholder="相对路径，留空列出根目录"></div>
+<div class="row wrap"><button class="light" data-action="list">列出</button><button class="light" data-action="mkdir">建目录</button><button class="light" data-action="read">读取</button><button data-action="write">写入</button><button class="danger" data-action="delete">删除</button></div>
+<pre id="entries"></pre></details>
+<div id="result" role="status"></div>
+<details open><summary>可读控件 · 截图坐标</summary><pre id="tree"></pre><button id="more" class="light" hidden>继续读取控件</button></details>
+<details><summary>换控制端</summary><p>文件含控制凭据，请私下保存。</p>
+<button id="export" class="light">保存当前会话文件</button></details>
+<button id="practice" hidden class="light">运行验收板测试</button><p id="proof"></p><details><summary>验收记录</summary>
+<label><input type="checkbox" id="keep">附验收板末帧和测试词</label><br>
+<button id="save" class="light">下载记录</button></details>
+</aside></div></main></body></html>

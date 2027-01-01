@@ -1,0 +1,8 @@
+手机大肥龙 / DafeilongBridge
+Copyright (c) 2027 杨光彩虹小白马
+SPDX-License-Identifier: AGPL-3.0-only
+
+Original project code and included original artwork are licensed under GNU AGPL v3.
+Third-party code remains subject to its applicable licenses.
+MCP-Phone-Use (Nicolas Laval), MIT: docs/MCP-Phone-Use-LICENSE.txt.
+Android Gradle wrapper, OkHttp, ML Kit, JUnit, Robolectric and npm dependencies have their own licenses; dependencies are fetched separately.

@@ -1,0 +1,177 @@
+{
+  "id": "land",
+  "label": "撞地回弹",
+  "frameWidth": 192,
+  "frameHeight": 208,
+  "frameCount": 8,
+  "sheet": "sheet.png",
+  "sheetWidth": 1536,
+  "sheetHeight": 208,
+  "columns": 8,
+  "rows": 1,
+  "spacing": 0,
+  "anchorPx": [
+    96,
+    202
+  ],
+  "pivotPx": [
+    96,
+    104
+  ],
+  "loop": false,
+  "end": "hold_last",
+  "durationMs": 880,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "durationsMs": [
+    70,
+    70,
+    90,
+    60,
+    70,
+    70,
+    90,
+    360
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/00.png",
+      "startMs": 0,
+      "durationMs": 70,
+      "srcRect": [
+        0,
+        0,
+        192,
+        208
+      ],
+      "pose": "首次触地，肚皮压扁"
+    },
+    {
+      "index": 1,
+      "file": "frames/01.png",
+      "startMs": 70,
+      "durationMs": 70,
+      "srcRect": [
+        192,
+        0,
+        384,
+        208
+      ],
+      "pose": "第一次回弹拉长"
+    },
+    {
+      "index": 2,
+      "file": "frames/02.png",
+      "startMs": 140,
+      "durationMs": 90,
+      "srcRect": [
+        384,
+        0,
+        576,
+        208
+      ],
+      "pose": "空中收圆"
+    },
+    {
+      "index": 3,
+      "file": "frames/03.png",
+      "startMs": 230,
+      "durationMs": 60,
+      "srcRect": [
+        576,
+        0,
+        768,
+        208
+      ],
+      "pose": "二次触地，较轻挤压"
+    },
+    {
+      "index": 4,
+      "file": "frames/04.png",
+      "startMs": 290,
+      "durationMs": 70,
+      "srcRect": [
+        768,
+        0,
+        960,
+        208
+      ],
+      "pose": "第二次小回弹"
+    },
+    {
+      "index": 5,
+      "file": "frames/05.png",
+      "startMs": 360,
+      "durationMs": 70,
+      "srcRect": [
+        960,
+        0,
+        1152,
+        208
+      ],
+      "pose": "落稳，轻微压缩"
+    },
+    {
+      "index": 6,
+      "file": "frames/06.png",
+      "startMs": 430,
+      "durationMs": 90,
+      "srcRect": [
+        1152,
+        0,
+        1344,
+        208
+      ],
+      "pose": "坐直，睁眼"
+    },
+    {
+      "index": 7,
+      "file": "frames/07.png",
+      "startMs": 520,
+      "durationMs": 360,
+      "srcRect": [
+        1344,
+        0,
+        1536,
+        208
+      ],
+      "pose": "气鼓鼓坐姿，停在这一帧"
+    }
+  ],
+  "physicsEvents": [
+    {
+      "frame": 0,
+      "timeMs": 0,
+      "type": "impact"
+    },
+    {
+      "frame": 1,
+      "timeMs": 70,
+      "type": "rebound_1"
+    },
+    {
+      "frame": 3,
+      "timeMs": 230,
+      "type": "contact_2"
+    },
+    {
+      "frame": 4,
+      "timeMs": 290,
+      "type": "rebound_2"
+    },
+    {
+      "frame": 5,
+      "timeMs": 360,
+      "type": "settle"
+    }
+  ]
+}

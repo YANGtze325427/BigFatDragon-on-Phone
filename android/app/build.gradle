@@ -1,0 +1,51 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cn.dafeilong.bridge'
+    compileSdk 36
+    buildFeatures { buildConfig true }
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'cn.dafeilong.bridge'
+        minSdk 30
+        targetSdk 36
+        versionCode 25
+        versionName '1.0'
+        // Build inputs contain only SHA-256 verifiers. The controller bearer
+        // remains in the private cloud workspace, never in a resource or DEX.
+        def pin = rootProject.file('../.private/controller.pin')
+        def hashes = pin.exists() ? pin.readLines('UTF-8') : ['', '']
+        if (pin.exists() && (hashes.size()!=2 || hashes.any { !(it ==~ /[a-f0-9]{64}/) }))
+            throw new GradleException("Invalid binding file")
+        buildConfigField 'String', 'CONTROLLER_DIGEST', '"' + hashes[0] + '"'
+        buildConfigField 'String', 'DEVICE_BINDING', '"' + hashes[1] + '"'
+        def relayOrigin = System.getenv('BRIDGE_DEFAULT_ORIGIN') ?: ''
+        if (relayOrigin && !(relayOrigin ==~ /https:\/\/[a-z0-9.-]+/)) throw new GradleException("Invalid default bridge URL")
+        buildConfigField 'String', 'RELAY_ORIGIN', '"' + relayOrigin + '"'
+    }
+    signingConfigs {
+        personal {
+            storeFile rootProject.file('../.private/bridge.jks')
+            storePassword System.getenv('BRIDGE_SIGN_PASSWORD')
+            keyAlias 'bridge'
+            keyPassword System.getenv('BRIDGE_SIGN_PASSWORD')
+        }
+    }
+    buildTypes { release { signingConfig signingConfigs.personal } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    testOptions.unitTests.includeAndroidResources = true
+    testOptions.unitTests.all {
+        // Run the Android 11–16 resource sets plus the native bitmap tests
+        // in a test JVM sized for all seven instrumented platform archives.
+        maxHeapSize = '1536m'
+        systemProperty 'maven.repo.local', new File(gradle.gradleUserHomeDir, 'robolectric-m2').absolutePath
+    }
+}
+dependencies {
+    implementation 'com.google.mlkit:text-recognition-chinese:16.0.1'
+    implementation 'com.squareup.okhttp3:okhttp:5.4.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16.1'
+}

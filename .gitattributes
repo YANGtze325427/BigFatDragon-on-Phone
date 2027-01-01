@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.jar binary
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Keep historical phone captures, deployment metadata and private instructions
+# in the owner's Git history only. No private acceptance data in source exports.
+/AGENTS.md export-ignore
+/docs/0.1.*/** export-ignore
+/docs/*.json export-ignore
+/docs/local-integration.txt export-ignore
+/docs/regression-011.txt export-ignore
+/docs/验收.md export-ignore
+/docs/验收-0.2.[2356].md export-ignore
+/docs/限制审查与开发交接.md export-ignore

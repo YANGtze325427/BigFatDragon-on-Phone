@@ -1,0 +1,3411 @@
+{
+  "format": "dafeilong.duo.v3",
+  "coordinateSpace": "local px from top-left, x right, y down, pixel centers at i+0.5",
+  "units": "ms",
+  "canvas": {
+    "big": [
+      352,
+      384
+    ],
+    "small": [
+      192,
+      208
+    ],
+    "smallBottom": [
+      96,
+      202
+    ]
+  },
+  "gripMode": "tuft",
+  "frontClip": [
+    -12,
+    -11,
+    12,
+    10
+  ],
+  "variants": {
+    "squeeze": {
+      "grab": {
+        "loop": false,
+        "durationMs": 500,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 100,
+            "grip": [
+              173.5,
+              209.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              104,
+              7
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/squeeze/sheet.png",
+            "bigFrame": "grab/big/frames/00.png",
+            "smallFrame": "grab/squeeze/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 6,
+            "smallId": 0
+          },
+          {
+            "index": 1,
+            "startMs": 100,
+            "durationMs": 80,
+            "grip": [
+              106.5,
+              161.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              40,
+              -42
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/squeeze/sheet.png",
+            "bigFrame": "grab/big/frames/01.png",
+            "smallFrame": "grab/squeeze/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 7,
+            "smallId": 0
+          },
+          {
+            "index": 2,
+            "startMs": 180,
+            "durationMs": 80,
+            "grip": [
+              85.5,
+              194.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              11,
+              -9
+            ],
+            "tipOffset": [
+              1,
+              23
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/squeeze/sheet.png",
+            "bigFrame": "grab/big/frames/02.png",
+            "smallFrame": "grab/squeeze/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 8,
+            "smallId": 0
+          },
+          {
+            "index": 3,
+            "startMs": 260,
+            "durationMs": 70,
+            "grip": [
+              75.5,
+              202.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "grab",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              21
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/squeeze/sheet.png",
+            "bigFrame": "grab/big/frames/03.png",
+            "smallFrame": "grab/squeeze/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 9,
+            "smallId": 0
+          },
+          {
+            "index": 4,
+            "startMs": 330,
+            "durationMs": 80,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              -2
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/squeeze/sheet.png",
+            "bigFrame": "grab/big/frames/04.png",
+            "smallFrame": "grab/squeeze/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 1
+          },
+          {
+            "index": 5,
+            "startMs": 410,
+            "durationMs": 90,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              100.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              6,
+              -31
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/squeeze/sheet.png",
+            "bigFrame": "grab/big/frames/05.png",
+            "smallFrame": "grab/squeeze/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 2
+          }
+        ]
+      },
+      "move": {
+        "loop": true,
+        "durationMs": 440,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 80,
+            "grip": [
+              107.5,
+              177.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              -6,
+              -8
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/squeeze/sheet.png",
+            "bigFrame": "move/big/frames/00.png",
+            "smallFrame": "move/squeeze/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 0,
+            "smallId": 0
+          },
+          {
+            "index": 1,
+            "startMs": 80,
+            "durationMs": 70,
+            "grip": [
+              111.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              1,
+              -13
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/squeeze/sheet.png",
+            "bigFrame": "move/big/frames/01.png",
+            "smallFrame": "move/squeeze/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 1,
+            "smallId": 1
+          },
+          {
+            "index": 2,
+            "startMs": 150,
+            "durationMs": 70,
+            "grip": [
+              104.5,
+              172.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              100.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              8,
+              -34
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/squeeze/sheet.png",
+            "bigFrame": "move/big/frames/02.png",
+            "smallFrame": "move/squeeze/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 2,
+            "smallId": 2
+          },
+          {
+            "index": 3,
+            "startMs": 220,
+            "durationMs": 80,
+            "grip": [
+              99.5,
+              170.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              -15
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/squeeze/sheet.png",
+            "bigFrame": "move/big/frames/03.png",
+            "smallFrame": "move/squeeze/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 3,
+            "smallId": 3
+          },
+          {
+            "index": 4,
+            "startMs": 300,
+            "durationMs": 70,
+            "grip": [
+              109.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              50.5,
+              135.5
+            ],
+            "free": [
+              116.5,
+              118.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              7
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/squeeze/sheet.png",
+            "bigFrame": "move/big/frames/04.png",
+            "smallFrame": "move/squeeze/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 4,
+            "smallId": 4
+          },
+          {
+            "index": 5,
+            "startMs": 370,
+            "durationMs": 70,
+            "grip": [
+              104.5,
+              173.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              137.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              4
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/squeeze/sheet.png",
+            "bigFrame": "move/big/frames/05.png",
+            "smallFrame": "move/squeeze/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 5,
+            "smallId": 5
+          }
+        ]
+      },
+      "tap": {
+        "loop": false,
+        "durationMs": 700,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 90,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -15
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/squeeze/sheet.png",
+            "bigFrame": "tap/big/frames/00.png",
+            "smallFrame": "tap/squeeze/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 3
+          },
+          {
+            "index": 1,
+            "startMs": 90,
+            "durationMs": 100,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -30
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/squeeze/sheet.png",
+            "bigFrame": "tap/big/frames/01.png",
+            "smallFrame": "tap/squeeze/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 1
+          },
+          {
+            "index": 2,
+            "startMs": 190,
+            "durationMs": 130,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              100.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -52
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/squeeze/sheet.png",
+            "bigFrame": "tap/big/frames/02.png",
+            "smallFrame": "tap/squeeze/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 2
+          },
+          {
+            "index": 3,
+            "startMs": 320,
+            "durationMs": 180,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "down",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/squeeze/sheet.png",
+            "bigFrame": "tap/big/frames/03.png",
+            "smallFrame": "tap/squeeze/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 6
+          },
+          {
+            "index": 4,
+            "startMs": 500,
+            "durationMs": 100,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "up",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -34
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/squeeze/sheet.png",
+            "bigFrame": "tap/big/frames/04.png",
+            "smallFrame": "tap/squeeze/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 1
+          },
+          {
+            "index": 5,
+            "startMs": 600,
+            "durationMs": 100,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              -1,
+              -10
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/squeeze/sheet.png",
+            "bigFrame": "tap/big/frames/05.png",
+            "smallFrame": "tap/squeeze/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 0
+          }
+        ]
+      },
+      "reach": {
+        "loop": false,
+        "durationMs": 180,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 70,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              -2,
+              -8
+            ],
+            "bigSheet": "reach/big/sheet.png",
+            "smallSheet": "reach/squeeze/sheet.png",
+            "bigFrame": "reach/big/frames/00.png",
+            "smallFrame": "reach/squeeze/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 0
+          },
+          {
+            "index": 1,
+            "startMs": 70,
+            "durationMs": 50,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              4,
+              -24
+            ],
+            "bigSheet": "reach/big/sheet.png",
+            "smallSheet": "reach/squeeze/sheet.png",
+            "bigFrame": "reach/big/frames/01.png",
+            "smallFrame": "reach/squeeze/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 1
+          },
+          {
+            "index": 2,
+            "startMs": 120,
+            "durationMs": 60,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -13
+            ],
+            "bigSheet": "reach/big/sheet.png",
+            "smallSheet": "reach/squeeze/sheet.png",
+            "bigFrame": "reach/big/frames/02.png",
+            "smallFrame": "reach/squeeze/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 3
+          }
+        ]
+      },
+      "slide": {
+        "loop": true,
+        "durationMs": 440,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 70,
+            "grip": [
+              107.5,
+              177.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/squeeze/sheet.png",
+            "bigFrame": "slide/big/frames/00.png",
+            "smallFrame": "slide/squeeze/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 0,
+            "smallId": 6
+          },
+          {
+            "index": 1,
+            "startMs": 70,
+            "durationMs": 70,
+            "grip": [
+              111.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/squeeze/sheet.png",
+            "bigFrame": "slide/big/frames/01.png",
+            "smallFrame": "slide/squeeze/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 1,
+            "smallId": 7
+          },
+          {
+            "index": 2,
+            "startMs": 140,
+            "durationMs": 80,
+            "grip": [
+              104.5,
+              172.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/squeeze/sheet.png",
+            "bigFrame": "slide/big/frames/02.png",
+            "smallFrame": "slide/squeeze/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 2,
+            "smallId": 8
+          },
+          {
+            "index": 3,
+            "startMs": 220,
+            "durationMs": 70,
+            "grip": [
+              99.5,
+              170.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/squeeze/sheet.png",
+            "bigFrame": "slide/big/frames/03.png",
+            "smallFrame": "slide/squeeze/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 3,
+            "smallId": 9
+          },
+          {
+            "index": 4,
+            "startMs": 290,
+            "durationMs": 70,
+            "grip": [
+              109.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              116.5,
+              118.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/squeeze/sheet.png",
+            "bigFrame": "slide/big/frames/04.png",
+            "smallFrame": "slide/squeeze/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 4,
+            "smallId": 10
+          },
+          {
+            "index": 5,
+            "startMs": 360,
+            "durationMs": 80,
+            "grip": [
+              104.5,
+              173.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/squeeze/sheet.png",
+            "bigFrame": "slide/big/frames/05.png",
+            "smallFrame": "slide/squeeze/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 5,
+            "smallId": 11
+          }
+        ]
+      },
+      "release": {
+        "loop": false,
+        "durationMs": 440,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 50,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "up",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -8
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/squeeze/sheet.png",
+            "bigFrame": "release/big/frames/00.png",
+            "smallFrame": "release/squeeze/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 11
+          },
+          {
+            "index": 1,
+            "startMs": 50,
+            "durationMs": 60,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              137.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              7,
+              3
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/squeeze/sheet.png",
+            "bigFrame": "release/big/frames/01.png",
+            "smallFrame": "release/squeeze/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 5
+          },
+          {
+            "index": 2,
+            "startMs": 110,
+            "durationMs": 80,
+            "grip": [
+              75.5,
+              202.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              50.5,
+              135.5
+            ],
+            "free": [
+              116.5,
+              118.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              5,
+              24
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/squeeze/sheet.png",
+            "bigFrame": "release/big/frames/02.png",
+            "smallFrame": "release/squeeze/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 9,
+            "smallId": 4
+          },
+          {
+            "index": 3,
+            "startMs": 190,
+            "durationMs": 70,
+            "grip": [
+              85.5,
+              194.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "letGo",
+            "gripGap": [
+              11,
+              -9
+            ],
+            "tipOffset": [
+              2,
+              17
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/squeeze/sheet.png",
+            "bigFrame": "release/big/frames/03.png",
+            "smallFrame": "release/squeeze/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 8,
+            "smallId": 3
+          },
+          {
+            "index": 4,
+            "startMs": 260,
+            "durationMs": 80,
+            "grip": [
+              106.5,
+              161.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              40,
+              -42
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/squeeze/sheet.png",
+            "bigFrame": "release/big/frames/04.png",
+            "smallFrame": "release/squeeze/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 7,
+            "smallId": 0
+          },
+          {
+            "index": 5,
+            "startMs": 340,
+            "durationMs": 100,
+            "grip": [
+              173.5,
+              209.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              104,
+              7
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/squeeze/sheet.png",
+            "bigFrame": "release/big/frames/05.png",
+            "smallFrame": "release/squeeze/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 6,
+            "smallId": 0
+          }
+        ]
+      }
+    },
+    "open": {
+      "grab": {
+        "loop": false,
+        "durationMs": 500,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 100,
+            "grip": [
+              173.5,
+              209.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              104,
+              7
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/open/sheet.png",
+            "bigFrame": "grab/big/frames/00.png",
+            "smallFrame": "grab/open/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 6,
+            "smallId": 12
+          },
+          {
+            "index": 1,
+            "startMs": 100,
+            "durationMs": 80,
+            "grip": [
+              106.5,
+              161.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              40,
+              -42
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/open/sheet.png",
+            "bigFrame": "grab/big/frames/01.png",
+            "smallFrame": "grab/open/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 7,
+            "smallId": 12
+          },
+          {
+            "index": 2,
+            "startMs": 180,
+            "durationMs": 80,
+            "grip": [
+              85.5,
+              194.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              11,
+              -9
+            ],
+            "tipOffset": [
+              1,
+              23
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/open/sheet.png",
+            "bigFrame": "grab/big/frames/02.png",
+            "smallFrame": "grab/open/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 8,
+            "smallId": 12
+          },
+          {
+            "index": 3,
+            "startMs": 260,
+            "durationMs": 70,
+            "grip": [
+              75.5,
+              202.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "grab",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              21
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/open/sheet.png",
+            "bigFrame": "grab/big/frames/03.png",
+            "smallFrame": "grab/open/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 9,
+            "smallId": 12
+          },
+          {
+            "index": 4,
+            "startMs": 330,
+            "durationMs": 80,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              -2
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/open/sheet.png",
+            "bigFrame": "grab/big/frames/04.png",
+            "smallFrame": "grab/open/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 13
+          },
+          {
+            "index": 5,
+            "startMs": 410,
+            "durationMs": 90,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              100.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              6,
+              -31
+            ],
+            "bigSheet": "grab/big/sheet.png",
+            "smallSheet": "grab/open/sheet.png",
+            "bigFrame": "grab/big/frames/05.png",
+            "smallFrame": "grab/open/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 14
+          }
+        ]
+      },
+      "move": {
+        "loop": true,
+        "durationMs": 440,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 80,
+            "grip": [
+              107.5,
+              177.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              -6,
+              -8
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/open/sheet.png",
+            "bigFrame": "move/big/frames/00.png",
+            "smallFrame": "move/open/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 0,
+            "smallId": 12
+          },
+          {
+            "index": 1,
+            "startMs": 80,
+            "durationMs": 70,
+            "grip": [
+              111.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              1,
+              -13
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/open/sheet.png",
+            "bigFrame": "move/big/frames/01.png",
+            "smallFrame": "move/open/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 1,
+            "smallId": 13
+          },
+          {
+            "index": 2,
+            "startMs": 150,
+            "durationMs": 70,
+            "grip": [
+              104.5,
+              172.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              100.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              8,
+              -34
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/open/sheet.png",
+            "bigFrame": "move/big/frames/02.png",
+            "smallFrame": "move/open/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 2,
+            "smallId": 14
+          },
+          {
+            "index": 3,
+            "startMs": 220,
+            "durationMs": 80,
+            "grip": [
+              99.5,
+              170.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              -15
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/open/sheet.png",
+            "bigFrame": "move/big/frames/03.png",
+            "smallFrame": "move/open/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 3,
+            "smallId": 15
+          },
+          {
+            "index": 4,
+            "startMs": 300,
+            "durationMs": 70,
+            "grip": [
+              109.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              50.5,
+              135.5
+            ],
+            "free": [
+              116.5,
+              118.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              7
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/open/sheet.png",
+            "bigFrame": "move/big/frames/04.png",
+            "smallFrame": "move/open/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 4,
+            "smallId": 16
+          },
+          {
+            "index": 5,
+            "startMs": 370,
+            "durationMs": 70,
+            "grip": [
+              104.5,
+              173.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              137.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              3,
+              4
+            ],
+            "bigSheet": "move/big/sheet.png",
+            "smallSheet": "move/open/sheet.png",
+            "bigFrame": "move/big/frames/05.png",
+            "smallFrame": "move/open/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 5,
+            "smallId": 17
+          }
+        ]
+      },
+      "tap": {
+        "loop": false,
+        "durationMs": 700,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 90,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -15
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/open/sheet.png",
+            "bigFrame": "tap/big/frames/00.png",
+            "smallFrame": "tap/open/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 15
+          },
+          {
+            "index": 1,
+            "startMs": 90,
+            "durationMs": 100,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -30
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/open/sheet.png",
+            "bigFrame": "tap/big/frames/01.png",
+            "smallFrame": "tap/open/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 13
+          },
+          {
+            "index": 2,
+            "startMs": 190,
+            "durationMs": 130,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              100.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -52
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/open/sheet.png",
+            "bigFrame": "tap/big/frames/02.png",
+            "smallFrame": "tap/open/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 14
+          },
+          {
+            "index": 3,
+            "startMs": 320,
+            "durationMs": 180,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "down",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/open/sheet.png",
+            "bigFrame": "tap/big/frames/03.png",
+            "smallFrame": "tap/open/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 18
+          },
+          {
+            "index": 4,
+            "startMs": 500,
+            "durationMs": 100,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "up",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -34
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/open/sheet.png",
+            "bigFrame": "tap/big/frames/04.png",
+            "smallFrame": "tap/open/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 13
+          },
+          {
+            "index": 5,
+            "startMs": 600,
+            "durationMs": 100,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              -1,
+              -10
+            ],
+            "bigSheet": "tap/big/sheet.png",
+            "smallSheet": "tap/open/sheet.png",
+            "bigFrame": "tap/big/frames/05.png",
+            "smallFrame": "tap/open/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 12
+          }
+        ]
+      },
+      "reach": {
+        "loop": false,
+        "durationMs": 180,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 70,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              -2,
+              -8
+            ],
+            "bigSheet": "reach/big/sheet.png",
+            "smallSheet": "reach/open/sheet.png",
+            "bigFrame": "reach/big/frames/00.png",
+            "smallFrame": "reach/open/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 12
+          },
+          {
+            "index": 1,
+            "startMs": 70,
+            "durationMs": 50,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              49.5,
+              115.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              4,
+              -24
+            ],
+            "bigSheet": "reach/big/sheet.png",
+            "smallSheet": "reach/open/sheet.png",
+            "bigFrame": "reach/big/frames/01.png",
+            "smallFrame": "reach/open/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 13
+          },
+          {
+            "index": 2,
+            "startMs": 120,
+            "durationMs": 60,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -13
+            ],
+            "bigSheet": "reach/big/sheet.png",
+            "smallSheet": "reach/open/sheet.png",
+            "bigFrame": "reach/big/frames/02.png",
+            "smallFrame": "reach/open/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 15
+          }
+        ]
+      },
+      "slide": {
+        "loop": true,
+        "durationMs": 440,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 70,
+            "grip": [
+              107.5,
+              177.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/open/sheet.png",
+            "bigFrame": "slide/big/frames/00.png",
+            "smallFrame": "slide/open/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 0,
+            "smallId": 18
+          },
+          {
+            "index": 1,
+            "startMs": 70,
+            "durationMs": 70,
+            "grip": [
+              111.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              128.5,
+              144.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/open/sheet.png",
+            "bigFrame": "slide/big/frames/01.png",
+            "smallFrame": "slide/open/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 1,
+            "smallId": 19
+          },
+          {
+            "index": 2,
+            "startMs": 140,
+            "durationMs": 80,
+            "grip": [
+              104.5,
+              172.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              135.5,
+              143.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/open/sheet.png",
+            "bigFrame": "slide/big/frames/02.png",
+            "smallFrame": "slide/open/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 2,
+            "smallId": 20
+          },
+          {
+            "index": 3,
+            "startMs": 220,
+            "durationMs": 70,
+            "grip": [
+              99.5,
+              170.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/open/sheet.png",
+            "bigFrame": "slide/big/frames/03.png",
+            "smallFrame": "slide/open/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 3,
+            "smallId": 21
+          },
+          {
+            "index": 4,
+            "startMs": 290,
+            "durationMs": 70,
+            "grip": [
+              109.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              116.5,
+              118.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/open/sheet.png",
+            "bigFrame": "slide/big/frames/04.png",
+            "smallFrame": "slide/open/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 4,
+            "smallId": 22
+          },
+          {
+            "index": 5,
+            "startMs": 360,
+            "durationMs": 80,
+            "grip": [
+              104.5,
+              173.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": true,
+            "event": "move",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              0
+            ],
+            "bigSheet": "slide/big/sheet.png",
+            "smallSheet": "slide/open/sheet.png",
+            "bigFrame": "slide/big/frames/05.png",
+            "smallFrame": "slide/open/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 5,
+            "smallId": 23
+          }
+        ]
+      },
+      "release": {
+        "loop": false,
+        "durationMs": 440,
+        "frames": [
+          {
+            "index": 0,
+            "startMs": 0,
+            "durationMs": 50,
+            "grip": [
+              73.5,
+              178.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              47.5,
+              131.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "up",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              0,
+              -8
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/open/sheet.png",
+            "bigFrame": "release/big/frames/00.png",
+            "smallFrame": "release/open/frames/00.png",
+            "bigRect": [
+              0,
+              0,
+              352,
+              384
+            ],
+            "smallRect": [
+              0,
+              0,
+              192,
+              208
+            ],
+            "bigId": 11,
+            "smallId": 23
+          },
+          {
+            "index": 1,
+            "startMs": 50,
+            "durationMs": 60,
+            "grip": [
+              79.5,
+              193.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              53.5,
+              137.5
+            ],
+            "free": [
+              119.5,
+              109.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              7,
+              3
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/open/sheet.png",
+            "bigFrame": "release/big/frames/01.png",
+            "smallFrame": "release/open/frames/01.png",
+            "bigRect": [
+              352,
+              0,
+              704,
+              384
+            ],
+            "smallRect": [
+              192,
+              0,
+              384,
+              208
+            ],
+            "bigId": 10,
+            "smallId": 17
+          },
+          {
+            "index": 2,
+            "startMs": 110,
+            "durationMs": 80,
+            "grip": [
+              75.5,
+              202.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              50.5,
+              135.5
+            ],
+            "free": [
+              116.5,
+              118.5
+            ],
+            "attached": true,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              0,
+              0
+            ],
+            "tipOffset": [
+              5,
+              24
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/open/sheet.png",
+            "bigFrame": "release/big/frames/02.png",
+            "smallFrame": "release/open/frames/02.png",
+            "bigRect": [
+              704,
+              0,
+              1056,
+              384
+            ],
+            "smallRect": [
+              384,
+              0,
+              576,
+              208
+            ],
+            "bigId": 9,
+            "smallId": 16
+          },
+          {
+            "index": 3,
+            "startMs": 190,
+            "durationMs": 70,
+            "grip": [
+              85.5,
+              194.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              46.5,
+              121.5
+            ],
+            "free": [
+              121.5,
+              142.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "letGo",
+            "gripGap": [
+              11,
+              -9
+            ],
+            "tipOffset": [
+              2,
+              17
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/open/sheet.png",
+            "bigFrame": "release/big/frames/03.png",
+            "smallFrame": "release/open/frames/03.png",
+            "bigRect": [
+              1056,
+              0,
+              1408,
+              384
+            ],
+            "smallRect": [
+              576,
+              0,
+              768,
+              208
+            ],
+            "bigId": 8,
+            "smallId": 15
+          },
+          {
+            "index": 4,
+            "startMs": 260,
+            "durationMs": 80,
+            "grip": [
+              106.5,
+              161.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              40,
+              -42
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/open/sheet.png",
+            "bigFrame": "release/big/frames/04.png",
+            "smallFrame": "release/open/frames/04.png",
+            "bigRect": [
+              1408,
+              0,
+              1760,
+              384
+            ],
+            "smallRect": [
+              768,
+              0,
+              960,
+              208
+            ],
+            "bigId": 7,
+            "smallId": 12
+          },
+          {
+            "index": 5,
+            "startMs": 340,
+            "durationMs": 100,
+            "grip": [
+              173.5,
+              209.5
+            ],
+            "tuft": [
+              88.5,
+              39.5
+            ],
+            "tip": [
+              45.5,
+              127.5
+            ],
+            "free": [
+              125.5,
+              144.5
+            ],
+            "attached": false,
+            "touching": false,
+            "event": "none",
+            "gripGap": [
+              104,
+              7
+            ],
+            "tipOffset": [
+              2,
+              25
+            ],
+            "bigSheet": "release/big/sheet.png",
+            "smallSheet": "release/open/sheet.png",
+            "bigFrame": "release/big/frames/05.png",
+            "smallFrame": "release/open/frames/05.png",
+            "bigRect": [
+              1760,
+              0,
+              2112,
+              384
+            ],
+            "smallRect": [
+              960,
+              0,
+              1152,
+              208
+            ],
+            "bigId": 6,
+            "smallId": 12
+          }
+        ]
+      }
+    }
+  },
+  "defaultVariant": "squeeze",
+  "swipe": {
+    "down": "first sample at slide start",
+    "move": "sample position at current gesture time, independent of pose",
+    "up": "final sample, before release",
+    "repeatEvents": false
+  }
+}

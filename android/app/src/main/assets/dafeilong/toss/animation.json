@@ -1,0 +1,150 @@
+{
+  "id": "toss",
+  "label": "被抛飞",
+  "frameWidth": 192,
+  "frameHeight": 208,
+  "frameCount": 8,
+  "sheet": "sheet.png",
+  "sheetWidth": 1536,
+  "sheetHeight": 208,
+  "columns": 8,
+  "rows": 1,
+  "spacing": 0,
+  "anchorPx": [
+    96,
+    202
+  ],
+  "pivotPx": [
+    96,
+    104
+  ],
+  "loop": true,
+  "end": "repeat",
+  "durationMs": 520,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "durationsMs": [
+    70,
+    60,
+    60,
+    70,
+    70,
+    60,
+    60,
+    70
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/00.png",
+      "startMs": 0,
+      "durationMs": 70,
+      "srcRect": [
+        0,
+        0,
+        192,
+        208
+      ],
+      "pose": "双爪张开"
+    },
+    {
+      "index": 1,
+      "file": "frames/01.png",
+      "startMs": 70,
+      "durationMs": 60,
+      "srcRect": [
+        192,
+        0,
+        384,
+        208
+      ],
+      "pose": "蹬腿收腹"
+    },
+    {
+      "index": 2,
+      "file": "frames/02.png",
+      "startMs": 130,
+      "durationMs": 60,
+      "srcRect": [
+        384,
+        0,
+        576,
+        208
+      ],
+      "pose": "重心偏向一侧"
+    },
+    {
+      "index": 3,
+      "file": "frames/03.png",
+      "startMs": 190,
+      "durationMs": 70,
+      "srcRect": [
+        576,
+        0,
+        768,
+        208
+      ],
+      "pose": "收翅蜷身"
+    },
+    {
+      "index": 4,
+      "file": "frames/04.png",
+      "startMs": 260,
+      "durationMs": 70,
+      "srcRect": [
+        768,
+        0,
+        960,
+        208
+      ],
+      "pose": "闭眼缩爪"
+    },
+    {
+      "index": 5,
+      "file": "frames/05.png",
+      "startMs": 330,
+      "durationMs": 60,
+      "srcRect": [
+        960,
+        0,
+        1152,
+        208
+      ],
+      "pose": "展翅踢腿"
+    },
+    {
+      "index": 6,
+      "file": "frames/06.png",
+      "startMs": 390,
+      "durationMs": 60,
+      "srcRect": [
+        1152,
+        0,
+        1344,
+        208
+      ],
+      "pose": "反向扭身"
+    },
+    {
+      "index": 7,
+      "file": "frames/07.png",
+      "startMs": 450,
+      "durationMs": 70,
+      "srcRect": [
+        1344,
+        0,
+        1536,
+        208
+      ],
+      "pose": "双爪回摆"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cn.dafeilong.practice'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'cn.dafeilong.practice'
+        minSdk 30
+        targetSdk 36
+        versionCode 4
+        versionName '1.0'
+    }
+    signingConfigs {
+        personal {
+            storeFile rootProject.file('../.private/bridge.jks')
+            storePassword System.getenv('BRIDGE_SIGN_PASSWORD')
+            keyAlias 'bridge'
+            keyPassword System.getenv('BRIDGE_SIGN_PASSWORD')
+        }
+    }
+    buildTypes { release { signingConfig signingConfigs.personal } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

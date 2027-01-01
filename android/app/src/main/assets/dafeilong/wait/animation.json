@@ -1,0 +1,120 @@
+{
+  "id": "wait",
+  "label": "等待连接",
+  "frameWidth": 192,
+  "frameHeight": 208,
+  "frameCount": 6,
+  "sheet": "sheet.png",
+  "sheetWidth": 1152,
+  "sheetHeight": 208,
+  "columns": 6,
+  "rows": 1,
+  "spacing": 0,
+  "anchorPx": [
+    96,
+    202
+  ],
+  "pivotPx": [
+    96,
+    104
+  ],
+  "loop": true,
+  "end": "repeat",
+  "durationMs": 2760,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "durationsMs": [
+    600,
+    470,
+    610,
+    450,
+    120,
+    510
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/00.png",
+      "startMs": 0,
+      "durationMs": 600,
+      "srcRect": [
+        0,
+        0,
+        192,
+        208
+      ],
+      "pose": "放空傻笑"
+    },
+    {
+      "index": 1,
+      "file": "frames/01.png",
+      "startMs": 600,
+      "durationMs": 470,
+      "srcRect": [
+        192,
+        0,
+        384,
+        208
+      ],
+      "pose": "吸气，肚皮微微鼓起"
+    },
+    {
+      "index": 2,
+      "file": "frames/02.png",
+      "startMs": 1070,
+      "durationMs": 610,
+      "srcRect": [
+        384,
+        0,
+        576,
+        208
+      ],
+      "pose": "呆毛摆回中央"
+    },
+    {
+      "index": 3,
+      "file": "frames/03.png",
+      "startMs": 1680,
+      "durationMs": 450,
+      "srcRect": [
+        576,
+        0,
+        768,
+        208
+      ],
+      "pose": "呼气，呆毛向右摆"
+    },
+    {
+      "index": 4,
+      "file": "frames/04.png",
+      "startMs": 2130,
+      "durationMs": 120,
+      "srcRect": [
+        768,
+        0,
+        960,
+        208
+      ],
+      "pose": "轻轻眨眼"
+    },
+    {
+      "index": 5,
+      "file": "frames/05.png",
+      "startMs": 2250,
+      "durationMs": 510,
+      "srcRect": [
+        960,
+        0,
+        1152,
+        208
+      ],
+      "pose": "睁开眼，肚皮落稳"
+    }
+  ]
+}

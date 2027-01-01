@@ -1,0 +1,120 @@
+{
+  "id": "lift",
+  "label": "被拎起",
+  "frameWidth": 192,
+  "frameHeight": 208,
+  "frameCount": 6,
+  "sheet": "sheet.png",
+  "sheetWidth": 1152,
+  "sheetHeight": 208,
+  "columns": 6,
+  "rows": 1,
+  "spacing": 0,
+  "anchorPx": [
+    96,
+    202
+  ],
+  "pivotPx": [
+    96,
+    104
+  ],
+  "loop": true,
+  "end": "repeat",
+  "durationMs": 460,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "durationsMs": [
+    80,
+    70,
+    80,
+    80,
+    70,
+    80
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/00.png",
+      "startMs": 0,
+      "durationMs": 80,
+      "srcRect": [
+        0,
+        0,
+        192,
+        208
+      ],
+      "pose": "左爪抬起"
+    },
+    {
+      "index": 1,
+      "file": "frames/01.png",
+      "startMs": 80,
+      "durationMs": 70,
+      "srcRect": [
+        192,
+        0,
+        384,
+        208
+      ],
+      "pose": "左爪挥到最高处"
+    },
+    {
+      "index": 2,
+      "file": "frames/02.png",
+      "startMs": 150,
+      "durationMs": 80,
+      "srcRect": [
+        384,
+        0,
+        576,
+        208
+      ],
+      "pose": "两爪收回"
+    },
+    {
+      "index": 3,
+      "file": "frames/03.png",
+      "startMs": 230,
+      "durationMs": 80,
+      "srcRect": [
+        576,
+        0,
+        768,
+        208
+      ],
+      "pose": "右爪上扬"
+    },
+    {
+      "index": 4,
+      "file": "frames/04.png",
+      "startMs": 310,
+      "durationMs": 70,
+      "srcRect": [
+        768,
+        0,
+        960,
+        208
+      ],
+      "pose": "右爪挥到最高处"
+    },
+    {
+      "index": 5,
+      "file": "frames/05.png",
+      "startMs": 380,
+      "durationMs": 80,
+      "srcRect": [
+        960,
+        0,
+        1152,
+        208
+      ],
+      "pose": "两脚回摆"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="access">允许已绑定的云端按需读屏、点按、滑动、输入和返回。</string>
+    <string name="settings">连接设置</string>
+    <string name="leaderboard">全球连摔榜</string>
+</resources>
